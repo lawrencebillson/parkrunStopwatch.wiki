@@ -24,7 +24,7 @@ The next steps:
 
 ## What are the design goals?
 
-Check out the full list [Here](http://www.google.cmo/)
+Check out the full list [Here](https://github.com/lawrencebillson/parkrunStopwatch/wiki/Design-Goals)
 
 ## Will you sell me one?
 The plan is to build it as open hardware so anyone can build or remix one. If you'd like to help test, give me a shout. I'll probably give a couple away to start with. 
