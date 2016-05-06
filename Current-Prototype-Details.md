@@ -3,7 +3,7 @@ The current prototype is based on an Aruino Uno (ugh!). This wasn't the first ch
 
 The current hardware is:
 * Arduino Uno R3
-* RTC / EEPROM module - one of [these](http://forum.hobbycomponents.com/viewtopic.php?f=39&t=1365)
+* RTC / EEPROM module - one of [these](http://forum.hobbycomponents.com/viewtopic.php?f=39&t=1365) - it includes 4096 bytes of EEPROM rated at 1,000,000 cycles (or 10,000,000 for the first 512 bytes)
 * LCD shield
 * DC/DC boost converter to make effective use batteries
 
