@@ -10,3 +10,10 @@ The current hardware is:
 
 # Software
 All of the code is being written in the Arduino 1.6 IDE. Currently, only the library that comes with the RTC/EEPROM module is required. The library can be grabbed from [here](https://github.com/dtu-mekatronik/HCRTC)
+
+
+## How can I reproduce this?
+1. Wire up the RTC / EEPROM module as per [these instructions](http://www.jaycar.com.au/medias/XC4450-manualMain.pdf?context=bWFzdGVyfGltYWdlc3wyNTIwNzJ8YXBwbGljYXRpb24vcGRmfGltYWdlcy9oMmIvaGM1Lzg4Njk2MTY3NzkyOTQucGRmfGNiMDI4MTVmNjE3MjA5OWI3OGEwNmJlOGM2Yjg3MTFjNzE3YjVkZDViZmQwMjdmOThkMTg0NzJhZTkxZGM1ZWE)
+2. Install the LCD shield
+3. Install the HCRTC library - instructions [here](https://github.com/dtu-mekatronik/HCRTC)
+4. Figure out a way to power the whole contraption
