@@ -6,7 +6,7 @@
 - Large “Runner crosses the line” button operated by a person’s hand
 - Display showing the place number
 - Accurate to better than 0.1 second in an hour
-- 3000 runners
+- 1000 runners
 - Uses a standard USB connector - ideally the same one used by the stopwatch
 - Predictable battery life 
 
