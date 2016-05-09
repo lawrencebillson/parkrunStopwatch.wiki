@@ -18,6 +18,8 @@ Not very much. So far I've achieved:
 * Write software for prototype 2, upload into this GitHub
 
 The next steps:
+* Draw a block diagram showing the program flow
+* Draw a block diagram showing how the circuit works
 * Layout a board / develop an enclosure
 * Iterate! 
 
