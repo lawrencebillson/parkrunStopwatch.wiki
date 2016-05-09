@@ -15,11 +15,11 @@ Not very much. So far I've achieved:
 * Developing a list of design goals
 * Building prototype number 1 - a PIC based system
 * Building prototype number 2 - an ATMega based system
+* Write software for prototype 2, upload into this GitHub
 
 The next steps:
-* Complete writing software with prototype 2, upload into this GitHub
-* Testing with the prototype
 * Layout a board / develop an enclosure
+* Iterate! 
 
 
 ## What are the design goals?
@@ -28,8 +28,4 @@ Check out the full list [Here](https://github.com/lawrencebillson/parkrunStopwat
 
 ## Will you sell me one?
 The plan is to build it as open hardware so anyone can build or remix one. If you'd like to help test, give me a shout. I'll probably give a couple away to start with. 
-
-
-
-
 
