@@ -16,12 +16,10 @@ So far I've achieved:
 * Building prototype number 1 - a PIC based system
 * Building prototype number 2 - an ATMega based system
 * Write software for prototype 2, upload into this GitHub
+* Drawing a block diagram showing how the circuit works
 
 The next steps:
-* Reverse engineer the boost converter 
-* Reverse engineer the RTC / EEPROM module 
 * Draw a block diagram showing the program flow
-* Draw a block diagram showing how the circuit works
 * Layout a board / develop an enclosure
 * Iterate! 
 
