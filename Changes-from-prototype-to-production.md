@@ -15,7 +15,7 @@
 * Use digital IOs rather than the LCD shield analogue value buttons - I can then use interrupts to process the results
 
 ### Choices
-**RTC / EEPROM - Make versus buy**:
+**RTC / EEPROM - Make versus buy**
 
 Make:
 * Easy to get a larger eeprom (more runners) 
