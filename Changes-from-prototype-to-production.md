@@ -30,6 +30,7 @@ Buy: (Current inclination)
 * Needs to use through-hole with an odd pitch
 
 **LCD - source / type**
+
 These are comparatively expensive (~$10) from Digikey. A suitable display can be had from eBay for closer to $3 at the expense of:
 * Less reliable supply chain
 * Less choice - they all seem to have backlights rather than being reflective/transflective
@@ -37,7 +38,9 @@ These are comparatively expensive (~$10) from Digikey. A suitable display can be
 Current thought is to use the eBay supply.
 
 **Enclosure**
+
 This whole thing is predicated on having a good enclosure with nice buttons. This will need a lot of thought!
 
-**Serial interface - Make versus buy**
+**Serial interface - Make versus buy**.
+
 Again, these can be had very inexpensively from eBay. Further thought is required. 
