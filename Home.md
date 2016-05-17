@@ -31,3 +31,7 @@ Check out the full list [Here](https://github.com/lawrencebillson/parkrunStopwat
 ## Will you sell me one?
 The plan is to build it as open hardware so anyone can build or remix one. If you'd like to help test, give me a shout. I'll probably give a couple away to start with. 
 
+## How does it work?
+Here's a sketch showing the system architecture. Code is in the repo.
+
+![System architecture graphic](https://raw.githubusercontent.com/lawrencebillson/parkrunStopwatch/master/System%20Architecture.gif)
